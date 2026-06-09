@@ -1,0 +1,155 @@
+
+body{
+    background-color: white;
+    color: black;
+    transition: all 0.4s ease;
+}
+
+.dark-mode{
+    background-color: #121212;
+    color: white;
+}
+.dark-mode a{
+    color: #4da6ff;
+}
+.dark-mode nav{
+    background-color: #222;
+}
+
+.dark-mode #titulo1{
+    color: white;
+    text-shadow: 2px 2px 10px black;
+}
+
+#titulo1{
+    text-align: center;
+    color: black;
+    font-size: 70px;
+    text-shadow: 2px 2px 10px gray;
+}
+
+
+#AudiA3 {
+    width: 300px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.menu a{
+    display: block;
+    width: 250px;
+
+    margin: 15px auto;
+    padding: 15px;
+
+    background-color: #4309ad;
+
+    color: white;
+    text-decoration: none;
+
+    text-align: center;
+    font-size: 24px;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.menu,
+.menu a {
+    color: whitesmoke;
+    font-size: 30px;
+    text-align: center;
+    text-decoration: none;
+    list-style: none;
+}
+.menu a:hover{
+    background-color: #2563eb;
+    transform: scale(1.05);
+}
+
+#temaBtn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    z-index: 9999;
+
+    width: 70px;
+    height: 70px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #4309ad;
+
+    cursor: pointer;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+
+    transition: 0.3s;
+}
+
+#temaBtn:hover{
+    transform: scale(1.1);
+}
+
+#logoinstagram {
+   position: fixed;
+    bottom: 100px; /* distância da parte de baixo */
+    left: 10px;  /* distância da direita */
+    width: 70px;
+    height: 70px;
+    
+}
+
+
+#iconeTema{
+    width: 40px;
+    height: 40px;
+    transition: 0.3s;
+    
+}
+
+#iconeTema:hover{
+    transform: scale(1.1);
+}
+
+#titulo2 {
+
+    text-align: center;
+    color: black;
+    font-size: 50px;
+    text-shadow: 2px 2px 10px rgb(255, 255, 255);
+
+}
+
+.dark-mode #titulo2{
+    color: white;
+    text-shadow: 2px 2px 10px black;
+}
+
+
+.imagens2 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+.imagens2 img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px; /* cantos arredondados */
+    box-shadow: 10px 4px 12px rgb(0, 0, 0); /* sombra */
+    border: 3px  solid blue;
+
+    transition: 0.3s;
+}
+
