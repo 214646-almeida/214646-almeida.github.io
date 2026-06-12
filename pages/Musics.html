@@ -1,43 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="./js/script.js"></script>
+
+    <title>Músicas</title>
+
+    <link rel="stylesheet" href="../css/StyleIndex.css">
+
+    <script src="../js/script.js"></script>
+
 </head>
+
 <body>
-    <h1>
-    <I><p style= "color:aliceblue;">Músicas_Almeida<I></h1>
-    </p>
-    <p>
-    <h2> 
-        <ul>
 
-           <li> <a href = "../index.html">Página Incial</a> </li>
-    </h2>
-        </ul>
-    <p>
-     
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0Enz8lbwvDmGg3UijbW7IS?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-            
-            <br>
+    <button type="button" onclick="alternarTemaPG()" id="temaBtn">
 
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2tR8iLdCeYhVcyPZvN6T7X?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-            
-            <br>
+        <img id="iconeTema"
+        src="../assets/moon.svg"
+        alt="Tema">
 
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0aOf6Y8RLmBWIspDtHjxna?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-            <br>
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4H9ZFTGkTG8Frqhqsxrgrs?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </button>
 
-            <br>
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2K9e0U2rkhTXB0GrHvXFkc?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <h1 id="titulo-musicas">
+        Músicas_Almeida
+    </h1>
 
-            <br>
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7y5y8jlKt9gbXydjOKUwli?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <div class="playlist">
 
+        <iframe src="https://open.spotify.com/embed/track/0Enz8lbwvDmGg3UijbW7IS?utm_source=generator"></iframe>
 
+        <iframe src="https://open.spotify.com/embed/track/2tR8iLdCeYhVcyPZvN6T7X?utm_source=generator"></iframe>
+
+        <iframe src="https://open.spotify.com/embed/track/0aOf6Y8RLmBWIspDtHjxna?utm_source=generator"></iframe>
+
+        <iframe src="https://open.spotify.com/embed/track/4H9ZFTGkTG8Frqhqsxrgrs?utm_source=generator"></iframe>
+
+        <iframe src="https://open.spotify.com/embed/track/2K9e0U2rkhTXB0GrHvXFkc?utm_source=generator"></iframe>
+
+        <iframe src="https://open.spotify.com/embed/track/7y5y8jlKt9gbXydjOKUwli?utm_source=generator"></iframe>
+
+    </div>
+
+    <div style="text-align:center;">
+
+        <a href="../index.html" class="btn-home">
+            Voltar para Home
+        </a>
+
+    </div>
+
+    <div id="acessibilidade">
+
+        <button onclick="aumentarFonte()">A+</button>
+
+        <button onclick="diminuirFonte()">A-</button>
+
+    </div>
 
 </body>
+
 </html>

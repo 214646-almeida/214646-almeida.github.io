@@ -3,11 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link href= "./css/StyleIndex.css" rel="stylesheet">
-    <script src="./js/script.js"></script>
+    <title>Currículo</title>
+    <link href= "../css/StyleIndex.css" rel="stylesheet">
+    <script src="../js/script.js"></script>
 </head>
-<body>
-    
+<body> <button type="button" onclick="alternarTemaPG()" id="temaBtn">
+
+    <img
+        id="iconeTema"
+        src="../assets/moon.svg"
+        alt="Alternar tema">
+
+</button>
+  
+<div class="cabecalho-curriculo">
+
+    <img
+        src="../assets/imagemcurriculo.jpeg"
+        alt="Gabriel Almeida"
+        class="foto-curriculo">
+
+    <h2 id="titulo2">Currículo - Gabriel Almeida</h2>
+
+</div>
+<section class="curriculo">
+
+    <h3>Objetivo Profissional</h3>
+
+    <p>
+        Superar as expectativas do cargo oferecido, buscando desenvolvimento pessoal
+        e profissional, contribuindo com minhas habilidades técnicas e trabalho em equipe
+        para agregar valor à empresa.
+    </p>
+
+    <h3>Formação Acadêmica</h3>
+
+    <table class="tabela-curriculo">
+
+        <tr>
+            <th>Curso</th>
+            <th>Instituição</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>Ensino Médio</td>
+            <td>Instituto Estadual Educacional Maurício Cardoso</td>
+            <td>Concluído</td>
+        </tr>
+
+        <tr>
+            <td>Análise e Desenvolvimento de Sistemas</td>
+            <td>Universidade de Passo Fundo (UPF)</td>
+            <td>Cursando</td>
+        </tr>
+
+    </table>
+
+    <h3>Qualificações</h3>
+
+    <table class="tabela-curriculo">
+
+        <tr>
+            <th>Curso</th>
+            <th>Instituição</th>
+        </tr>
+
+        <tr>
+            <td>Informática Empresarial</td>
+            <td>JF Cursos Profissionalizantes e Idiomas</td>
+        </tr>
+
+        <tr>
+            <td>Auxiliar Administrativo</td>
+            <td>JF Cursos Profissionalizantes e Idiomas</td>
+        </tr>
+
+        <tr>
+            <td>Excel Avançado</td>
+            <td>Plataforma Ouro Moderno</td>
+        </tr>
+
+    </table>
+
+    <h3>Experiência Profissional</h3>
+
+    <ul>
+
+        <li>
+            Instrutor de Cursos – JF Cursos Profissionalizantes e Idiomas (Atual)
+        </li>
+
+        <li>
+            Auxiliar Administrativo – Sicredi Botucaraí RS/MG
+        </li>
+
+        <li>
+            Monitor e Atendimento ao Público – Animagia
+        </li>
+
+    </ul>
+
+    <h3>Informações Adicionais</h3>
+
+    <p>
+        Possuo experiência em montagem, manutenção e formatação de computadores,
+        conhecimento avançado em sistemas operacionais e redes, boa comunicação,
+        facilidade para trabalho em equipe, organização, pontualidade e atendimento ao cliente.
+    </p>
+
+</section>
+
+
+<div style="text-align:center;">
+    <a href="../index.html" class="btn-home">
+        Voltar para Home
+    </a>
+
+    <div id="acessibilidade">
+
+    <button onclick="aumentarFonte()">A+</button>
+
+    <button onclick="diminuirFonte()">A-</button>
+
+</div>
+</div>
+
 </body>
 </html>

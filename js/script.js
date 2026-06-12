@@ -28,7 +28,13 @@ window.onload = function(){
         document.body.classList.add("dark-mode");
 
         if(icone){
-            icone.src = "./assets/sun.svg";
+
+            if(window.location.pathname.includes("/pages/")){
+                icone.src = "../assets/sun.svg";
+            }else{
+                icone.src = "./assets/sun.svg";
+            }
+
         }
     }
 
@@ -49,6 +55,32 @@ function alternarTemaPG() {
 
         localStorage.setItem("tema", "light");
         icone.src = "../assets/moon.svg";
+
+    }
+
+}
+
+let tamanhoFonte = 100;
+
+function aumentarFonte(){
+
+    if(tamanhoFonte < 150){
+
+        tamanhoFonte += 10;
+
+        document.body.style.fontSize = tamanhoFonte + "%";
+
+    }
+
+}
+
+function diminuirFonte(){
+
+    if(tamanhoFonte > 80){
+
+        tamanhoFonte -= 10;
+
+        document.body.style.fontSize = tamanhoFonte + "%";
 
     }
 
